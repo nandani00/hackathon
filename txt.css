@@ -1,0 +1,143 @@
+
+        :root {
+            --bg-color: #91b3d4;
+            --sidebar-width: 240px;
+            --google-blue: #1a73e8;
+            --google-red: #d93025;
+            --text-dark: #434755d0;
+            --text-gray: #5f6368;
+            --border-color: #7a87a1;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            display: flex;
+            color: var(--text-dark);
+        }
+
+        /* --- Sidebar --- */
+        .sidebar {
+            width: var(--sidebar-width);
+            height: 100vh;
+            background: rgba(122, 173, 214, 0.703);
+            border-right: 1px solid var(--border-color);
+            position: fixed;
+            padding-top: 20px;
+        }
+
+        .sidebar-brand {
+            padding: 0 24px 20px;
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--google-blue);
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 24px;
+            text-decoration: none;
+            color: var(--text-gray);
+            border-radius: 0 25px 25px 0;
+            margin-right: 10px;
+            transition: 0.2s;
+        }
+
+        .nav-item i { margin-right: 15px; width: 20px; text-align: center; }
+
+        .nav-item.active {
+            background-color: #86b1d9;
+            color: var(--google-blue);
+            font-weight: 500;
+        }
+
+        .nav-item:hover:not(.active) { background-color: #f1f3f4; }
+
+        /* --- Main Content --- */
+        .main-content {
+            margin-left: var(--sidebar-width);
+            flex-grow: 1;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container { max-width: 950px; width: 100%; }
+
+        /* Original Home Content Styling */
+        .content-section {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+            gap: 20px;
+        }
+
+        .content-section img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .content-text h2 { margin-top: 0; color: var(--google-blue); }
+        .content-text h3 { font-size: 14px; font-weight: normal; color: var(--text-gray); line-height: 1.5; }
+
+        /* Banner & Profile */
+        .header-top {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .motivation-banner {
+            background: #3e4e7d;
+            color: white;
+            border-radius: 12px;
+            padding: 20px 40px;
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile-small {
+            margin-left: 30px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #ccc;
+            margin-bottom: 5px;
+        }
+
+        /* Quick Action Buttons */
+        .action-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .action-btn {
+            background: white;
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: 500;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 14px;
+        }
+
+        .action-btn:hover { background: #f8f9fa; border-color: var(--google-blue); }
